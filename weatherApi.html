@@ -1,0 +1,19 @@
+<template>
+  <lightning-card  title="Weather Display">
+    <div class="slds-p-around_medium lgc-bg">
+            <lightning-input  label="Search City" onchange={handlechange} required></lightning-input>
+        </div>
+        <div class="slds-p-m-around_center">
+            <lightning-button variant="brand" label="Get Weather" onclick={handleclick}></lightning-button>
+            </div>
+            <template if:true={condition}>
+            <div class="slds-m-top_medium slds-text-align_center">
+                <img src={imageUrl} alt="Weather Icon" style="width:60px; height:60px;" />
+
+                <p style="font-size: 18px; font-weight: bold; margin-top:10px;">
+                    {condition}
+                </p>
+            </div>
+        </template>
+        </lightning-card>
+</template>
